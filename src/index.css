@@ -1,0 +1,18 @@
+/* --- Reset Vite dark theme --- */
+body {
+  margin: 0;
+  background-color: #f8f9fa;  /* Light gray background */
+  color: #212529;             /* Bootstrap text color */
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Optional: make links look nice */
+a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0a58ca;
+  text-decoration: underline;
+}
