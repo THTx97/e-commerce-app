@@ -83,7 +83,7 @@ To preview the build locally:
 ## 🧑‍💻 Author
 
 **Tousiff T H**
-📧 youremail@example.com
+📧 tousiffth97@gmail.com
 🔗 https://github.com/THTx97
 
 ---
