@@ -1,93 +1,82 @@
 # 🛒 E-Commerce App
 
-A React-based single-page application that displays products fetched from the [DummyJSON API](https://dummyjson.com/products).
-Built using **Vite**, **React Router DOM**, and **React Bootstrap**, this project demonstrates API integration, dynamic routing, and lazy loading.
+A minimal React + Vite storefront demo that fetches product data from the DummyJSON API and demonstrates routing, API integration, and responsive UI.
 
----
+## Table of contents
 
-## 🚀 Features
+- Quick Start
+- Features
+- Scripts
+- Project Structure
+- API
+- Contributing
+- Author & License
 
-- Fetches product data from DummyJSON API
-- Displays product cards with image, price, and rating
-- Product detail page with carousel, brand, description, and category
-- Back button navigation
-- Loading spinner and error handling
-- Responsive design using React Bootstrap
-- Lazy loading for route-based code splitting
+## Quick Start
 
----
+Prerequisites: Node 16+ and npm.
 
-## 🧠 Tech Stack
+1. Install dependencies
 
-- **React.js (Vite)**
-- **React Router DOM**
-- **React Bootstrap + Bootstrap**
-- **DummyJSON API**
-
----
-
-## 📂 Folder Structure
-
-src/
-├── components/
-│   ├── Navbar.jsx
-│   └── ProductCard.jsx
-├── pages/
-│   ├── ProductList.jsx
-│   └── ProductDetail.jsx
-├── services/
-│   └── api.js
-├── App.jsx
-├── main.jsx
-├── index.css
-└── app.css
-
----
-
-## ⚙️ Installation and Setup
-
-1. **Clone the repository**
-   git clone https://github.com/your-username/e-commerce-app.git
-   cd e-commerce-app
-
-2. **Install dependencies**
    npm install
 
-3. **Start the development server**
+2. Run locally
+
    npm run dev
 
-4. **Open the app in your browser**
+3. Open in the browser
+
    http://localhost:5173
 
----
+4. Build for production
 
-## 🧩 Build for Production
-
-To create an optimized production build:
    npm run build
 
-To preview the build locally:
+5. Preview production build
+
    npm run preview
 
----
+6. Lint the project
 
-## 📚 API Reference
+   npm run lint
 
-**Base URL:** https://dummyjson.com/products
+## Features
 
-- **GET /products** → Fetch all products
-- **GET /products/:id** → Fetch a single product by ID
+- Product list and detail pages
+- Client-side routing with lazy-loaded routes
+- Responsive UI using React Bootstrap
+- Loading and error states
+- Simple service layer for API calls
 
----
+## Scripts (from package.json)
 
-## 🧑‍💻 Author
+- `npm run dev` — start Vite dev server
+- `npm run build` — build production bundle
+- `npm run preview` — locally preview production build
+- `npm run lint` — run ESLint
 
-**Tousiff T H**
-📧 tousiffth97@gmail.com
-🔗 https://github.com/THTx97
+## Project structure
 
----
+- `src/components/` — reusable UI components (`Navbar.jsx`, `ProductCard.jsx`)
+- `src/pages/` — route views (`ProductList.jsx`, `ProductDetail.jsx`)
+- `src/services/api.js` — API helper (base URL and fetch helpers)
+- `src/App.jsx`, `src/main.jsx` — app entry and routing
 
-## 📄 License
+## API
 
-This project is open source and available under the **MIT License**.
+This project uses the DummyJSON product API by default. Base URL: `https://dummyjson.com/products`.
+
+- Fetch all products: `GET /products`
+- Fetch a single product: `GET /products/:id`
+
+To switch to another API or a local mock, update the base URL in `src/services/api.js`.
+
+## Contributing
+
+Suggestions, bug reports, and PRs are welcome. For small changes, open an issue or submit a pull request.
+
+## Author & License
+
+**Tousiff T H** — tousiffth97@gmail.com
+
+This project is released under the MIT License.
